@@ -12,3 +12,5 @@ jobs:
     steps:
       - name: print-welcome
         run: echo "hello! you run my first workflow successfully!!!!!"
+      - name: print-goodBay
+        run: echo "goodbaaaaaaaaaaaaay!"
