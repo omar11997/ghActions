@@ -1,4 +1,4 @@
 function greet(name){
     
-    return `Hellooo, ${name}`;
+    return `Hellooo, ${name}!`;
 }
