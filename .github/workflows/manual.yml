@@ -1,5 +1,15 @@
 on:
   workflow_dispatch:
+    inputs:
+      enviroment:
+        description: "Choose the Enviroment"
+        required: true
+        default: "Staging"
+        type: choice
+        options:
+          - Staging
+          - Production
+        
 
 
 jobs:
