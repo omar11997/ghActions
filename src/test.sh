@@ -1,7 +1,7 @@
 #!/bin/bash
 
 #src/test.sh
-EXPECTED="Hello, Test!"
+EXPECTED="Hello, Test! your learing of gitHub Actions works correct"
 
 OUTPUT=$(node -e "console.log(require('./src/app')('Test'))")
 
